@@ -13,6 +13,10 @@ test.describe('About Page', () => {
     // Check that content is visible
     await expect(page.getByText('Nestled in the heart of Seattle')).toBeVisible();
     await expect(page.getByText('The name "Tailspin" reflects')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Find the right match' })).toBeVisible();
+    await expect(page.getByText('Prepare your home')).toBeVisible();
+    await expect(page.getByText('Plan the first week')).toBeVisible();
+    await expect(page.getByText('Ask for support')).toBeVisible();
     
     // Check the fictional organization note
     await expect(page.getByText('Tailspin Shelter is a fictional organization')).toBeVisible();
