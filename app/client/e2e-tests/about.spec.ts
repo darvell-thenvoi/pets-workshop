@@ -20,6 +20,8 @@ test.describe('About Page', () => {
     await expect(page.getByRole('heading', { name: 'Know your routine' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Bring the right details' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Plan the first week' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Stay supported' })).toBeVisible();
+    await expect(page.getByText('settling-in advice')).toBeVisible();
     
     // Check the fictional organization note
     await expect(page.getByText('Tailspin Shelter is a fictional organization')).toBeVisible();
