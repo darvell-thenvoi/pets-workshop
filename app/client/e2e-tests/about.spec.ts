@@ -13,6 +13,11 @@ test.describe('About Page', () => {
     // Check that content is visible
     await expect(page.getByText('Nestled in the heart of Seattle')).toBeVisible();
     await expect(page.getByText('The name "Tailspin" reflects')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Plan a calmer first week together' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Before you visit' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'During the meet' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'After adoption' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Browse available dogs' })).toHaveAttribute('href', '/');
     
     // Check the fictional organization note
     await expect(page.getByText('Tailspin Shelter is a fictional organization')).toBeVisible();
